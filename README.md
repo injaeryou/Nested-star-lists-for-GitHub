@@ -6,13 +6,14 @@
 [![Firefox Add-ons](https://img.shields.io/amo/v/nested-star-lists-for-github?logo=firefoxbrowser&logoColor=white&label=Firefox%20Add-ons)](https://addons.mozilla.org/en-US/firefox/addon/nested-star-lists-for-github/)
 [![Edge Add-ons](https://img.shields.io/badge/dynamic/json?label=Edge%20Add-ons&color=ea7233&prefix=v&query=%24.version&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fhnhkbaomfpbmimpljamampajglpakknp)](https://microsoftedge.microsoft.com/addons/detail/nested-star-lists-for-git/hnhkbaomfpbmimpljamampajglpakknp)
 
-GitHub star lists are one level deep. This browser extension (Chrome, Firefox and Edge, Manifest V3) reads a naming convention, `parent/child`, and draws your star lists as a collapsible folder tree: on the profile's stars tab, and as a pinned rail of every list beside a single list's page. The star button's "Add to list" panel gets the same tree on a repo page and anywhere a repo row carries a star button.
+GitHub star lists are one level deep; name a list `parent/child` and this browser extension (Chrome, Firefox and Edge) draws your star lists as a collapsible folder tree.
 
-No list is modified: your lists keep their real names, and the tree is built in the page from them.
-
-> [!NOTE]
-> No API token: your lists are read through the GitHub session you are already
-> signed into: private lists included, nothing sent anywhere, nothing to leak.
+- **Stars tab**: your lists as a folder tree, at any depth.
+- **List page**: a pinned rail of every list beside the one you are reading, with a filter.
+- **"Add to list" panel**: the star button's panel folds the same way, on a repo page and anywhere else a star button appears.
+- **Naming a list**: creating or renaming a list offers the folders you already use, like `parent/`.
+- **Nothing modified**: your lists keep their real names; the tree is built in the page from them.
+- **No API token**: lists are read through the GitHub session you are already signed into, private lists included; nothing is sent anywhere.
 
 ![The stars tab, drawn as a folder tree](assets/After-1280x800.png)
 

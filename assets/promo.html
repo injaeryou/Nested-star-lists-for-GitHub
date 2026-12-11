@@ -13,15 +13,20 @@
     color: #e6edf3; overflow: hidden;
   }
   body.marquee { width: 1400px; height: 560px; flex-direction: row; gap: 90px; }
+  /* GitHub's social preview: the marquee, cut down to 1280x640. */
+  body.social { width: 1280px; height: 640px; gap: 64px; }
 
   .icon { width: 88px; height: 88px; }
   .marquee .icon { width: 176px; height: 176px; }
+  .social .icon { width: 144px; height: 144px; }
 
   h1 { font-size: 34px; font-weight: 650; letter-spacing: -.5px; line-height: 1.2; text-align: center; }
   .marquee h1 { font-size: 68px; text-align: left; }
   h1 .dim { color: #8b949e; }
   p { margin-top: 14px; font-size: 15px; color: #8b949e; text-align: center; }
   .marquee p { font-size: 28px; text-align: left; }
+  .social h1 { font-size: 60px; }
+  .social p { font-size: 26px; }
 
   /* The tree mock: what the extension actually does, in the store's own pixels. */
   .tree { display: none; }
@@ -66,4 +71,5 @@
 
 <script>
   if (location.search.includes('marquee')) document.body.className = 'marquee';
+  if (location.search.includes('social')) document.body.className = 'marquee social';
 </script>
